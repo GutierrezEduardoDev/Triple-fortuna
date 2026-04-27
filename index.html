@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triple Fortuna</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+        <section>
+            <article class="parte-1">
+                <div class="panel-1">
+                    <form>
+                        <div>
+                            <label for="j1">Digite el nombre del jugador1: </label>
+                            <input type="text" id="j1">
+                        </div>
+                        <br>
+                        <div>
+                            <label for="j2">Digite el nombre del jugador2: </label>
+                            <input type="text" id="j2">
+                        </div>
+                        <br>
+                        <div>
+                            <label for="rondas">Digite el número de rondas: </label>
+                            <input type="number" id="rondas">
+                        </div>
+                        <div class="boton">
+                            <button type="button" class="btn" id="btncomenzar">Haga click para comenzar el juego</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="panel-2">
+                    <h3>Fin del Juego</h3>
+                    <br>
+                    <p>Resultado: <span id="rj"></span></p>
+                    <br>
+                    <p>¿Quieres seguir jugando?</p>
+                    <br>                        
+                    <div class="botones">
+                        <button id="btns" class="btn" type="button">Si</button>
+                        <button id="btnn" class="btn" type="button">No</button>
+                    </div>
+                </div>
+            </article>
+            <article class="parte-2">
+                <div class="panel">
+                    <div class="jugador">
+                        <p>Jugador 1: <span id="nj1"></span></p>
+                        <p>Puntaje: <span id="puntaje1">0</span></p>
+                    </div>
+                    <div class="dados">
+                        <img id="img1j1" src="imagenes/cara.png" alt="">
+                        <img id="img2j1" src="imagenes/cara.png" alt="">
+                        <img id="img3j1" src="imagenes/cara.png" alt="">
+                    </div>
+                    <div class="boton">
+                        <button id="btnj1" class="btn" type="button" disabled>Lanzar los dados</button>
+                    </div>
+                </div>
+                <div class="panel">
+                    <div class="jugador">
+                        <p>Jugador 2: <span id="nj2"></span></p>
+                        <p>Puntaje: <span id="puntaje2">0</span></p></div>
+                    <div class="dados">
+                        <img id="img1j2" src="imagenes/cara.png" alt="">
+                        <img id="img2j2" src="imagenes/cara.png" alt="">
+                        <img id="img3j2" src="imagenes/cara.png" alt="">
+                    </div>
+                    <div class="boton">
+                        <button id="btnj2" class="btn" type="button" disabled>Lanzar los dados</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
